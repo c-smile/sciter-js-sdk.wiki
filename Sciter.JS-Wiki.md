@@ -1,4 +1,3 @@
-# Sciter.JS
 
 ### DOM and Runtime implementation status
 
