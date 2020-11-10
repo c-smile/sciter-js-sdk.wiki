@@ -14,6 +14,8 @@ class Element extends Node and so all its methods are available on element
 * `element.nextElementSibling`
 * `element.previousElementSibling`
 * `element.value`
+* `element.styles` - returns reference to Element.Style class.
+* `element.state` - returns reference to Element.State class (Sciter.JS specific).
 
 #### Methods:
 
