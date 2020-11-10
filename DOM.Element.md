@@ -15,7 +15,7 @@ class Element extends Node and so all its methods are available on element
 * `element.previousElementSibling`
 * `element.value`
 * `element.style` - returns reference to [Element.Style](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Element.Style) class.
-* `element.state` - returns reference to Element.State class (Sciter.JS specific).
+* `element.state` - returns reference to [Element.State](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Element.State) class (Sciter.JS specific).
 
 #### Methods:
 
