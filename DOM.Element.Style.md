@@ -15,7 +15,7 @@ var bgColor = element.style["background-color"];
 
 #### Methods:
 
-* element.style.getPropertyValue(name)
-* element.style.setProperty(name, value [,important])
-* element.style.removeProperty(name)
+* `element.style.getPropertyValue(name)`
+* `element.style.setProperty(name, value [,important])`
+* `element.style.removeProperty(name)`
 
