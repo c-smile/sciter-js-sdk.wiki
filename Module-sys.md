@@ -106,3 +106,29 @@ sys is built on top of [libuv](https://github.com/libuv/libuv) that Sciter uses 
 
 ## ```sys.spawn()``` - running processes with stdin/strout/stderr redirection.
 
+* process.kill()
+* process.wait()
+* process.pid
+* process.stdin
+* process.stdout
+* process.stderr
+
+## ```sys.****``` - miscellaneous functions.
+
+* sys.hrtime()
+* sys.gettimeofday()
+* sys.uname()
+* sys.isatty()
+* sys.environ()
+* sys.getenv()
+* sys.setenv()
+* sys.unsetenv()
+* sys.cwd()
+* sys.homedir()
+* sys.tmpdir()
+* sys.exepath()
+* sys.random()
+
+
+
+
