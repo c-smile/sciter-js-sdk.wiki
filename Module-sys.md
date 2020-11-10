@@ -17,9 +17,16 @@ async function connect() {
   ...
 }
 ```
-### ```fs``` namespace - file system
 
-* fs.open
+sys is built on top of [libuv](https://github.com/libuv/libuv) that Sciter uses internally and QuickJS/libuv wrappers from [txiki project](https://github.com/saghul/txiki.js/). 
+
+## sys
+
+### ```sys.fs``` namespace - file system.
+
+#### functions
+
+* fs.open()
 * fs.stat
 * fs.lstat
 * fs.realpath
@@ -32,3 +39,20 @@ async function connect() {
 * fs.readdir
 * fs.readFile
 
+#### classes
+
+##### fs.File class - represents file. 
+
+* file.read()
+* file.write()
+* file.close()
+* file.fileno()
+* file.stat()
+* file.path
+
+##### fs.Dir class - directory visitor 
+
+* dir.close()
+* dir.path
+* dir.next()
+* [async iterator]
