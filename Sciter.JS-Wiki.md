@@ -28,6 +28,6 @@
 
 * [sciter](https://github.com/c-smile/sciter-js-sdk/wiki/sciter.module) - Sciter's general methods.
 * [sys](https://github.com/c-smile/sciter-js-sdk/wiki/sys.module) - System, File system and communication primitives.
-* [env](https://github.com/c-smile/sciter-js-sdk/wiki/env.module) - Running environment primitives.
+* [env](https://github.com/c-smile/sciter-js-sdk/wiki/Module-env) - Running environment primitives.
 * [bjson](https://github.com/c-smile/sciter-js-sdk/wiki/bjson.module) - "binary JSON".
 
