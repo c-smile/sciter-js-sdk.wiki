@@ -20,9 +20,7 @@ async function connect() {
 
 sys is built on top of [libuv](https://github.com/libuv/libuv) that Sciter uses internally and QuickJS/libuv wrappers from [txiki project](https://github.com/saghul/txiki.js/). 
 
-## sys
-
-### ```sys.fs``` namespace - file system.
+## ```sys.fs``` namespace - file system.
 
 #### functions
 
@@ -41,7 +39,7 @@ sys is built on top of [libuv](https://github.com/libuv/libuv) that Sciter uses 
 
 #### classes
 
-##### fs.File class - represents file. 
+### fs.File class - represents file. 
 
 * file.read()
 * file.write()
@@ -50,9 +48,61 @@ sys is built on top of [libuv](https://github.com/libuv/libuv) that Sciter uses 
 * file.stat()
 * file.path
 
-##### fs.Dir class - directory visitor 
+### fs.Dir class - directory visitor 
 
 * dir.close()
 * dir.path
 * dir.next()
 * [async iterator]
+
+## Network functions.
+
+### TCP socket class 
+
+* socket.close()
+* socket.read()
+* socket.write()
+* socket.shutdown()
+* socket.fileno()
+* socket.listen()
+* socket.accept()
+* socket.getsockname()
+* socket.getpeername()
+* socket.connect()
+* socket.bind()
+
+### UDP socket class 
+
+* socket.close()
+* socket.recv()
+* socket.send()
+* socket.fileno()
+* socket.getsockname()
+* socket.getpeername()
+* socket.connect()
+* socket.bind()
+
+### Pipe - IPC mostly  
+
+* socket.close()
+* socket.read()
+* socket.write()
+* socket.fileno()
+* socket.listen()
+* socket.accept()
+* socket.getsockname()
+* socket.getpeername()
+* socket.connect()
+* socket.bind()
+
+### TTY primitives 
+
+* tty.close()
+* tty.read()
+* tty.write()
+* tty.fileno()
+* tty.setMode()
+* tty.getWinSize()
+
+## ```sys.spawn()``` - running processes with stdin/strout/stderr redirection.
+
