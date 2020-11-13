@@ -29,12 +29,12 @@ Instances of the Window class represent desktop windows.
 #### properties:
  
   * `window.state` - read/write, one of:
-
     * `Window.WINDOW_SHOWN`
     * `Window.WINDOW_MINIMIZED`
     * `Window.WINDOW_MAXIMIZED`
     * `Window.WINDOW_FULL_SCREEN`
     * `Window.WINDOW_HIDDEN`
+  * `window.graphicsBackend` - reports current graphics backend used: "direct2d", "Skia/OpenGL", etc. 
 
 #### methods:
 
@@ -42,6 +42,8 @@ Instances of the Window class represent desktop windows.
   * `window.close([value])` - request to close the window, the value is a return value used in modal dialogs;
   * `window.selectFile(...)` - file open/save dialog, TBD;
   * `window.selectFolder(...)` - folder open dialog, TBD;
+  * `window.mediaVar(varname[,value])` - gets/sets media variable that can be used in CSS as `@media varname {...}`
+  * `window.mediaVars([values:object])` - gets/sets media variables. 
 
 #### class methods and properties:
 
