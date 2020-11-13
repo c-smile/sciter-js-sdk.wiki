@@ -55,7 +55,12 @@ class Element extends Node and so all its methods are available on element
 
 * `element.timer(milliseconds, callback: function): true | false`
   
-  Starts timer on element. If the element already has timer with that callback it first gets removed and new timer started instead. This allows to implement effective throttling. If the callback function returns `true` value then the timer will keep ticking (like interval timer). The callback is called with `this` set to the element.  
+  Starts timer on element. If the element already has timer with that callback it first gets removed and new timer started instead. This allows to implement effective throttling. If the callback function returns `true` value then the timer will keep ticking (like interval timer). The callback is called with `this` set to the element. 
+
+* `element.checkCommand(command [, params]): flags`
+* `element.executeCommand(command [, params]): flags`
+
+  Support of editing input elements: `<htmlarea>` (WYSIWYG editor), `<plaintext>` (multiline text editor), `<textarea>` and `<input|text>`. TBD.
 
 #### Methods (Sciter.JS/Reactor specific):
 
