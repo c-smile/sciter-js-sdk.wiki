@@ -32,6 +32,7 @@ class Element extends Node and so all its methods are available on element
 * `element.getAttributeNames()`
 * `element.removeAttribute()`
 * `element.setAttribute()`
+* `element.dispatchEvent(event: Event [,post: boolean)` sends or posts instance of [Event](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Event) class. The _post_ is a Sciter specific flag - if it is provided and is `true` then the function places event into event queue for later dispatch. 
 
 #### Methods (Sciter.JS specific):
 
@@ -51,4 +52,31 @@ class Element extends Node and so all its methods are available on element
 * `element.off(handler: function): Element`
   
   Unsubscribe event handlers by function reference;
+
+* `element.timer(milliseconds, callback: function): true | false`
+  
+  Starts timer on element. If the element already has timer with that callback it first gets removed and new timer started instead. This allows to implement effective throttling. If the callback function returns `true` value then the timer will keep ticking (like interval timer). The callback is called with `this` set to the element.  
+
+#### Methods (Sciter.JS/Reactor specific):
+
+* `element.append( vnode )` - appends element defined by JSX expression:
+  
+   ```JavaScript
+   list.append(<li>yet another item</li>);
+   ```
+
+* `element.prepend( vnode )` - insert the element as first child
+
+* `element.patch( vnode )` - patches content of the element by `vnode` using rules of ReactJS .
+
+* `element.componentUpdate( obj )` - does the following:  
+
+   ```JavaScript
+   Object.assign(element,obj);      // 1. merge properties
+   element.post( (element) => {     // 2. enqueue update
+     var vnode = element.render();  // 3. calls .render() that must return vnode (JSX expression)
+     element.patch(vnode);          // 4. reconciliation / patching
+   });
+
+ 
 
