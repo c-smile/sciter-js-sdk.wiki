@@ -35,6 +35,8 @@ Instances of the Window class represent desktop windows.
     * `Window.WINDOW_FULL_SCREEN`
     * `Window.WINDOW_HIDDEN`
   * `window.graphicsBackend` - reports current graphics backend used: "direct2d", "Skia/OpenGL", etc. 
+  * `window.minSize = [w,h]` - set minimal size of resizable window. 
+  * `window.maxSize = [w,h]` - set maximum size of resizable window.
 
 #### methods:
 
@@ -44,10 +46,23 @@ Instances of the Window class represent desktop windows.
   * `window.selectFolder(...)` - folder open dialog, TBD;
   * `window.mediaVar(varname[,value])` - gets/sets media variable that can be used in CSS as `@media varname {...}`
   * `window.mediaVars([values:object])` - gets/sets media variables. 
+  * `window.addEventHandler("eventname", handler)` - subscribe to window related events 
+  * `window.on("eventname", handler)` - subscribe to window related events 
+  * `window.off("eventname" | handler)` - unsubscribe event handler either by name, namespace or handler reference  
 
 #### class methods and properties:
 
   * `Window.this` - instance of Window class - this window reference;
   * `Window.screenBox([monitor,] whatBox, boxPart)` - reports geometry of desktop, TBD
+  * `Window.modal(JSX)` - shows message boxes: `<info>..</info>`, `<alert>..</alert>`, `<error>..</error>`, `<question>..</question>`.
+  * `Window.modal{params}` - shows window as dialog, for params see `new Window {params}` above.
 
+#### eventsL
+
+Use `Window.this.on("eventname", handler)` to subscribe to these events: 
+
+  * `"statechange"` - after `window.state` change 
+  * `"resolutionchange"` - after window moved to another monitor with different resolution, or user have changed screen resolution. 
+  * `"replacementstart"` 
+  * `"replacementend"` - user start/end moving or resizing window chrome. 
 
