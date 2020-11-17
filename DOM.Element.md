@@ -16,6 +16,14 @@ class Element extends Node and so all its methods are available on element
 * `element.value`
 * `element.style` - returns reference to [Element.Style](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Element.Style) class.
 * `element.state` - returns reference to [Element.State](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Element.State) class (Sciter.JS specific).
+* `element.classList` : 
+   * `element.classList.item(n)`
+   * `element.classList.add(name, ...)`
+   * `element.classList.remove(name, ...)`
+   * `element.classList.toggle(name [,force: bool])`
+   * `element.classList.contains(name)`
+   * `element.classList.length`
+   * `element.classList.entries()` - array, list of classes
 
 #### Methods:
 
@@ -32,7 +40,7 @@ class Element extends Node and so all its methods are available on element
 * `element.getAttributeNames()`
 * `element.removeAttribute()`
 * `element.setAttribute()`
-* `element.dispatchEvent(event: Event [,post: boolean)` sends or posts instance of [Event](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Event) class. The _post_ is a Sciter specific flag - if it is provided and is `true` then the function places event into event queue for later dispatch. 
+* `element.dispatchEvent(event: CustomEvent [,post: boolean)` sends or posts instance of [Event](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Event) class. The _post_ is a Sciter specific flag - if it is provided and is `true` then the function places event into event queue for later dispatch. 
 
 #### Methods (Sciter.JS specific):
 
