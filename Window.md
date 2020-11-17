@@ -54,8 +54,8 @@ Instances of the Window class represent desktop windows.
 
   * `Window.this` - instance of Window class - this window reference;
   * `Window.screenBox([monitor,] whatBox, boxPart)` - reports geometry of desktop, TBD
-  * `Window.modal(JSX)` - shows message boxes: `<info>..</info>`, `<alert>..</alert>`, `<error>..</error>`, `<question>..</question>`.
-  * `Window.modal{params}` - shows window as dialog, for params see `new Window {params}` above.
+  * `Window.modal(JSX) : any` - shows message boxes: `<info>..</info>`, `<alert>..</alert>`, `<error>..</error>`, `<question>..</question>`.
+  * `Window.modal{params} : any` - shows window as dialog, for params see `new Window {params}` above. The function returns window close value of `Window.this.close(valToReturn)` call in the window. 
 
 #### events
 
