@@ -57,7 +57,7 @@ Instances of the Window class represent desktop windows.
   * `Window.modal(JSX)` - shows message boxes: `<info>..</info>`, `<alert>..</alert>`, `<error>..</error>`, `<question>..</question>`.
   * `Window.modal{params}` - shows window as dialog, for params see `new Window {params}` above.
 
-#### eventsL
+#### events
 
 Use `Window.this.on("eventname", handler)` to subscribe to these events: 
 
