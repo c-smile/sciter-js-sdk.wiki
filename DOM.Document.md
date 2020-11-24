@@ -15,3 +15,4 @@ Note: in Sciter.JS `Document` extends `Element` class - `document` represents ro
 * `document.createTextNode()`
 * `document.createComment()`
 * `document.createDocumentFragment()`
+* `document.createNodeIterator(root[, whatToShow[, filter]])` returns `NodeIterator`
