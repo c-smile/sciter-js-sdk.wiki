@@ -24,6 +24,7 @@ class Element extends Node and so all its methods are available on element
    * `element.classList.contains(name)`
    * `element.classList.length`
    * `element.classList.entries()` - array, list of classes
+* `element.childNodes` returns `NodeList`
 
 #### Methods:
 
