@@ -16,7 +16,7 @@
 
 * [Document](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Document)
 * [Element](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Element)
-* [Node](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Node)
+* [Node](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Node): [Text](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Text-and-DOM.Comment#class-text-extends-node---text-nodes) and [Comment](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Text-and-DOM.Comment#class-comment-extends-node---comment-nodes)
 * [Event](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Event)
 
 #### Sciter specific objects
