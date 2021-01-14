@@ -1,11 +1,17 @@
 ## Execution environment module
 
-* env.launch(docPathOrUrl) - open document by registered application
-* env.language()
-* env.country()
-* env.userName()
-* env.machineName()
-* env.domainName()
-* env.OS
-* env.PLATFORM
-* env.DEVICE
+#### constants:
+
+* `env.OS` - OS identification name, for example `"Windows-8.1"`
+* `env.PLATFORM` - OS/platform generic name: `"Windows"`, `"OSX"`, `"Linux"`, `"Android"`, etc.
+* `env.DEVICE` - device type: `"desktop"`, `"mobile"`
+
+#### functions:
+
+* `env.language()` - returns two-letter language abbreviation of user's default language, for example `"en"` for English.
+* `env.country()` - returns two-letter country abbreviation, for example `"CA"` for Canada.  
+* `env.userName()` - returns current user name. 
+* `env.machineName()` - machine network name.  
+* `env.domainName()` - machine network domain.
+* `env.launch(path)` - method to open documents and start applications;
+    Example: `Sciter.launch("https://sciter.com")` will open default browser with that url.
