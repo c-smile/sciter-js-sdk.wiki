@@ -24,7 +24,9 @@ class Element extends Node and so all its methods are available on element
    * `element.classList.contains(name)`
    * `element.classList.length`
    * `element.classList.entries()` - array, list of classes
-* `element.childNodes` returns `NodeList`
+* `element.disabled`
+* `element.readonly` 
+* `element.src`
 
 #### Methods:
 
@@ -42,6 +44,10 @@ class Element extends Node and so all its methods are available on element
 * `element.removeAttribute()`
 * `element.setAttribute()`
 * `element.dispatchEvent(event: CustomEvent [,post: boolean)` sends or posts instance of [Event](https://github.com/c-smile/sciter-js-sdk/wiki/DOM.Event) class. The _post_ is a Sciter specific flag - if it is provided and is `true` then the function places event into event queue for later dispatch. 
+* `element.scrollTo()`
+* `element.scrollIntoView()`
+* `element.click()` - generates click event on the element 
+* `element.focus()` - sets input focus to the element
 
 #### Methods (Sciter.JS specific):
 
