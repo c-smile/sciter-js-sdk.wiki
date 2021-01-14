@@ -1,5 +1,7 @@
 ## Execution environment module
 
+The module represents current OS and running environment.
+
 #### constants:
 
 * `env.OS` - OS identification name, for example `"Windows-8.1"`
@@ -14,4 +16,7 @@
 * `env.machineName()` - machine network name.  
 * `env.domainName()` - machine network domain.
 * `env.launch(path)` - method to open documents and start applications;
-    Example: `Sciter.launch("https://sciter.com")` will open default browser with that url.
+    Example: `env.launch("https://sciter.com")` will open default browser with that url.
+* `env.variable(name:string[,toset:string | null]): string` - TBD
+* `env.variables(): object` - TBD
+
