@@ -71,6 +71,11 @@ class Element extends Node and so all its methods are available on element
 
   Support of editing input elements: `<htmlarea>` (WYSIWYG editor), `<plaintext>` (multiline text editor), `<textarea>` and `<input|text>`. TBD.
 
+* `element.xcall(name:string [, arg0, ..., argN]): any`
+
+  Interaction with native behaviors attached to the element. `element.xcall("foo")` will end up in [`handle_scripting_call()`](https://github.com/c-smile/sciter-js-sdk/blob/main/include/sciter-x-behavior.h#L749) of native behavior attached to the element.
+
+
 #### Methods (Sciter.JS/Reactor specific):
 
 * `element.append( vnode )` - appends element defined by JSX expression:
