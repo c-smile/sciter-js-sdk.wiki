@@ -51,7 +51,7 @@ Instances of the Window class represent desktop windows.
   * `window.off("eventname" | handler)` - unsubscribe event handler either by name, namespace or handler reference  
   * `window.xcall(name:string [, arg0, ..., argN]): any`
 
-  Interaction with native behaviors attached to the window. `Window.this.xcall("foo")` will end up in [`handle_scripting_call()`](https://github.com/c-smile/sciter-js-sdk/blob/main/include/sciter-x-behavior.h#L749) of native behavior attached to the window using [SciterWindowAttachEventHandler](https://github.com/c-smile/sciter-js-sdk/blob/main/include/sciter-x-behavior.h#L898) API.
+    Interaction with native behaviors attached to the window. `Window.this.xcall("foo")` will end up in [`handle_scripting_call()`](https://github.com/c-smile/sciter-js-sdk/blob/main/include/sciter-x-behavior.h#L749) of native behavior attached to the window using [SciterWindowAttachEventHandler](https://github.com/c-smile/sciter-js-sdk/blob/main/include/sciter-x-behavior.h#L898) API.
 
 
 #### class methods and properties:
