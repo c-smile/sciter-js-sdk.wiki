@@ -81,6 +81,12 @@ class Element extends Node and so all its methods are available on element
 
   Interaction with native behaviors attached to the element. `element.xcall("foo")` will end up in [`handle_scripting_call()`](https://github.com/c-smile/sciter-js-sdk/blob/main/include/sciter-x-behavior.h#L749) of native behavior attached to the element.
 
+* `element.paintBackground = function(graphics)`
+* `element.paintForeground = function(graphics)`
+* `element.paintContent = function(graphics)`
+* `element.paintOutline = function(graphics)` 
+
+  Immediate mode drawing "ports". Functions assigned to these properties will be called when the element is rendered on screen so they can draw anything on top (or below) of default HTML/CSS rendering.
 
 #### Methods (Sciter.JS/Reactor specific):
 
